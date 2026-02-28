@@ -1,0 +1,21 @@
+{
+  "name": "lab5",
+  "version": "1.0.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bigill-sunny"
+  },
+  "license": "ISC",
+  "author": "Bikramjit Singh Gill",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "sass-build": "sass --no-source-map scss:css",
+    "sass-watch": "sass --watch --no-source-map scss:css"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.97.3"
+  }
+}
